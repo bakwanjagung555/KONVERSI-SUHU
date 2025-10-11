@@ -90,6 +90,4 @@ if pilihan == 11:
 if pilihan == 12:
     r = float(input("Masukkan Suhu (R°): "))
     print(f"Hasil {reamur_to_kelvin(r):.2f} K°")
-    r = float(input("Masukkan Suhu (R): "))
-    print(f"Hasil {reamur_to_celcius(r):.2f} C°")
     
