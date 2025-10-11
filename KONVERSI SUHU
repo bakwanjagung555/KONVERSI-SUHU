@@ -47,31 +47,31 @@ if pilihan == 1:
     c = float(input("Masukkan Suhu (C°): "))
     print(f"Hasil {celcius_to_farenheit(c):.2f} F°")
     
-if pilihan == 2:
+elif pilihan == 2:
     c = float(input("Masukkan Suhu (C°): "))
     print(f"Hasil {celcius_to_kelvin(c):.2f} K°")
     
-if pilihan == 3:
+elif pilihan == 3:
     c = float(input("Masukkan Suhu (C°): "))
     print(f"Hasil {celcius_to_reamur(c):.2f} R°")
     
-if pilihan == 4:
+elif pilihan == 4:
     f = float(input("Masukkan Suhu (F°): "))
     print(f"Hasil {farenheit_to_celcius(f):.2f} C°")
 
-if pilihan == 5:
+elif pilihan == 5:
     f = float(input("Masukkan Suhu (F°): "))
     print(f"Hasil {farenheit_to_kelvin(f):.2f} K°")
 
-if pilihan == 6:
+elif pilihan == 6:
     f = float(input("Masukkan Suhu (F°): "))
     print(f"Hasil {farenheit_to_reamur(f):.2f} R°")
     
-if pilihan == 7:
+elif pilihan == 7:
     k = float(input("Masukkan Suhu (K°): "))
     print(f"Hasil {kelvin_to_celcius(k):.2f} C°")
 
-if pilihan == 8:
+elif pilihan == 8:
     k = float(input("Masukkan Suhu (K°): "))
     print(f"Hasil {kelvin_to_farenheit(k):.2f} F°")
 
@@ -79,15 +79,17 @@ if pilihan == 9:
     k = float(input("Masukkan Suhu (K°): "))
     print(f"Hasil {kelvin_to_reamur(k):.2f} R°")
     
-if pilihan == 10:
+elif pilihan == 10:
     r = float(input("Masukkan Suhu (R°): "))
     print(f"Hasil {reamur_to_celcius(r):.2f} C°")
 
-if pilihan == 11:
+elif pilihan == 11:
     r = float(input("Masukkan Suhu (R°): "))
     print(f"Hasil {reamur_to_farenheit(r):.2f} F°")
 
-if pilihan == 12:
+elif pilihan == 12:
     r = float(input("Masukkan Suhu (R°): "))
     print(f"Hasil {reamur_to_kelvin(r):.2f} K°")
+else:
+    print("Input Tidak Valid")
     
