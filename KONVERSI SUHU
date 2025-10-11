@@ -1,15 +1,28 @@
 def celcius_to_farenheit(c):
-    return c * (9/5) + 35
+    return c * (9/5) + 32
 def celcius_to_kelvin(c):
-    return 275 + c
+    return 273 + c
 def celcius_to_reamur(c):
-    return c * (4/5) + 35
+    return c * (4/5)
 def farenheit_to_celcius(f):
     return (5 / 9) * (f - 32)
+def farenheit_to_kelvin(f):
+    return (5 / 9) * (f - 32) + 273
+def farenheit_to_reamur(f):
+    return (4 / 9) * (f - 32)
 def kelvin_to_celcius(k):
     return k - 273
+def kelvin_to_farenheit(k):
+    return (9 / 5) * (k - 273) + 32
+def kelvin_to_reamur(k):
+    return (4 / 5) * (k - 273)
 def reamur_to_celcius(r):
     return (5 / 4) * r
+def reamur_to_farenheit(r):
+    return (9 / 5) * r + 32
+def reamur_to_kelvin(r):
+    return (5 / 4) * r + 273
+
 
 #Pilihan Konversi
 print("=== Konversi Suhu ===")
@@ -17,8 +30,14 @@ print("1. Celcius to Farenheit")
 print("2. Celcius to Kelvin")
 print("3. Celcius to reamur")
 print("4. Farenheit to Celcius")
-print("5. Kelvin to Celcius")
-print("6. Reamur to Celcius")
+print("5. Farenheit to Kelvin")
+print("6. Farenheit to Reamur")
+print("7. Kelvin to Celcius")
+print("8. Kelvin to Farenheit")
+print("9. Kelvin to Reamur")
+print("10. Reamur to Celcius")
+print("11. Reamur to Farenheit")
+print("12. Reamur to Kelvin")
 
 #Pilihasn konversi
 pilihan = int(input("Pilih Konversi: "))
@@ -30,21 +49,47 @@ if pilihan == 1:
     
 if pilihan == 2:
     c = float(input("Masukkan Suhu (C°): "))
-    print(f"Hasil {celcius_to_kelvin(c):.2f} K")
+    print(f"Hasil {celcius_to_kelvin(c):.2f} K°")
     
 if pilihan == 3:
     c = float(input("Masukkan Suhu (C°): "))
-    print(f"Hasil {celcius_to_reamur(c):.2f} R")
+    print(f"Hasil {celcius_to_reamur(c):.2f} R°")
     
 if pilihan == 4:
     f = float(input("Masukkan Suhu (F°): "))
     print(f"Hasil {farenheit_to_celcius(f):.2f} C°")
-    
+
 if pilihan == 5:
-    k = float(input("Masukkan Suhu (K): "))
-    print(f"Hasil {kelvin_to_celcius(k):.2f} C°")
-    
+    f = float(input("Masukkan Suhu (F°): "))
+    print(f"Hasil {farenheit_to_kelvin(f):.2f} K°")
+
 if pilihan == 6:
+    f = float(input("Masukkan Suhu (F°): "))
+    print(f"Hasil {farenheit_to_reamur(f):.2f} R°")
+    
+if pilihan == 7:
+    k = float(input("Masukkan Suhu (K°): "))
+    print(f"Hasil {kelvin_to_celcius(k):.2f} C°")
+
+if pilihan == 8:
+    k = float(input("Masukkan Suhu (K°): "))
+    print(f"Hasil {kelvin_to_farenheit(k):.2f} F°")
+
+if pilihan == 9:
+    k = float(input("Masukkan Suhu (K°): "))
+    print(f"Hasil {kelvin_to_reamur(k):.2f} R°")
+    
+if pilihan == 10:
+    r = float(input("Masukkan Suhu (R°): "))
+    print(f"Hasil {reamur_to_celcius(r):.2f} C°")
+
+if pilihan == 11:
+    r = float(input("Masukkan Suhu (R°): "))
+    print(f"Hasil {reamur_to_farenheit(r):.2f} F°")
+
+if pilihan == 12:
+    r = float(input("Masukkan Suhu (R°): "))
+    print(f"Hasil {reamur_to_kelvin(r):.2f} K°")
     r = float(input("Masukkan Suhu (R): "))
     print(f"Hasil {reamur_to_celcius(r):.2f} C°")
     
